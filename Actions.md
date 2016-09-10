@@ -2,8 +2,6 @@
 
 ## Создание
 
-{code}
-int* a = new int;
-{code}
+`int* a = new int;`
 
 ## Движение
